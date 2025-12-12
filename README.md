@@ -1,7 +1,7 @@
 # SketchPlan
 
 **TO RECREATE THE TRAINING DATA**
-1. Download test and shell training data from: WILL BE LINK HERE
+1. Download test and shell training data from: https://drive.google.com/file/d/17uUZlp00rUqjln9tlSnOb0F29HOh5a0w/view?usp=sharing
 2. Extract data into SketchPlan folder
 3. Download Zip-NeRF undistorted data from: https://smerf-3d.github.io/#data
 4. Place the images, images_2, images_4, images_8, sparse directories into data/env_here/ for nyc, london, alameda and berlin
